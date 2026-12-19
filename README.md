@@ -18,16 +18,12 @@ Dữ liệu:
 - Nước: Việt Nam, Thái Lan, Indonesia, Singapore, Malaysia, Philippines, Campuchia.
 - Giai đoạn: 2000 đến năm mới nhất có số liệu.
 - Ngày tải: 16/12/2026
-Cách chạy:
-```bash
-git clone <địa-chỉ-repo>
-cd Nhom-7-Viet-Nam-va-ASEAN
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-jupyter notebook notebooks/analysis.ipynb
-```
-Trong Jupyter chọn *Kernel → Restart & Run All*. Lần đầu notebook cần Internet để tải dữ liệu từ API của World Bank; các lần sau đọc lại từ `data/raw/`. Muốn tải lại dữ liệu mới, đặt `REFRESH = True` trong ô cấu hình.
+
+
+
+
+
+
 
 
 | Vai | Thành viên | Việc chính | Pull request |
