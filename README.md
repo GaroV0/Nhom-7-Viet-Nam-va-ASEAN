@@ -12,7 +12,7 @@ Dữ liệu:
 - Tuổi thọ khi sinh, tổng | SP.DYN.LE00.IN | năm 
 
 - Nguồn: World Bank, World Development Indicators (https://databank.worldbank.org/source/world-development-indicators).
-- Nước: Việt Nam, Thái Lan, Indonesia, Singapore, Malaysia, Philippines, Campuchia.
+- Nước: Việt Nam, Thái Lan, Indonesia, Singapore.
 - Giai đoạn: 2000 đến năm mới nhất có số liệu.
 - Ngày tải: *(điền ngày; notebook cũng ghi vào `data/raw/DOWNLOAD_INFO.txt`)*.
 - Giấy phép: *(điền sau khi xác nhận trên trang chỉ số của World Bank. Dữ liệu mở của World Bank thường dùng CC BY 4.0, yêu cầu ghi nguồn.)*
