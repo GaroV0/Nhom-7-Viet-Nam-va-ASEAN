@@ -1,1 +1,83 @@
+from pathlib import Path
+from datetime import date
 
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import requests
+
+ROOT = Path.cwd().parent if Path.cwd().name == "notebooks" else Path.cwd()
+RAW, CLEAN, FIG = ROOT / "data" / "raw", ROOT / "data" / "clean", ROOT / "figures"
+for p in (RAW, CLEAN, FIG):
+    p.mkdir(parents=True, exist_ok=True)
+
+COUNTRIES = {
+    "VNM": "Việt Nam",
+    "THA": "Thái Lan",
+    "IDN": "Indonesia",
+    "SGP": "Singapore"
+}
+
+COLORS = {
+    "Việt Nam": "#d62728", "Thái Lan": "#1f77b4", "Indonesia": "#2ca02c", "Singapore": "#ff7f0e"
+}
+
+INDICATORS = {
+    "NY.GDP.PCAP.KD": "gdp_pc",    
+    "SP.DYN.LE00.IN": "life_exp",  
+}
+START, END = 2000, 2024
+REFRESH = False  
+
+plt.rcParams.update({"figure.dpi": 120, "axes.grid": True, "grid.alpha": 0.3})
+def fetch_indicator(code: str) -> pd.DataFrame:
+    path = RAW / f"{code}.csv"
+    if path.exists() and not REFRESH:
+        return pd.read_csv(path)
+    url = f"https://api.worldbank.org/v2/country/{';'.join(COUNTRIES)}/indicator/{code}"
+    r = requests.get(
+        url,
+        params={"format": "json", "date": f"{START}:{END}", "per_page": 1000},
+        timeout=60,
+    )
+    r.raise_for_status()
+    payload = r.json()
+    if len(payload) < 2 or payload[1] is None:
+        raise RuntimeError(f"API không trả dữ liệu cho {code}: {payload[0]}")
+    rows = [
+        {
+            "iso3": d["countryiso3code"],
+            "country_wb": d["country"]["value"],
+            "year": int(d["date"]),
+            "value": d["value"],
+            "indicator": code,
+        }
+        for d in payload[1]
+    ]
+    df = pd.DataFrame(rows)
+    df.to_csv(path, index=False)
+    with open(RAW / "DOWNLOAD_INFO.txt", "a", encoding="utf-8") as f:
+        f.write(f"{code}\ttải ngày {date.today().isoformat()}\t{url}\n")
+    return df
+
+
+raw = pd.concat([fetch_indicator(c) for c in INDICATORS], ignore_index=True)
+print(raw.shape)
+raw.head()
+raw["var"] = raw["indicator"].map(INDICATORS)
+df = (
+    raw.pivot_table(index=["iso3", "year"], columns="var", values="value")
+    .reset_index()
+    .sort_values(["iso3", "year"])
+    .reset_index(drop=True)
+)
+df["country"] = df["iso3"].map(COUNTRIES)
+
+missing = df[["gdp_pc", "life_exp"]].isna().groupby(df["country"]).sum()
+print("Số năm thiếu dữ liệu:")
+display(missing) if "display" in globals() else print(missing)
+
+print("Năm mới nhất có dữ liệu:")
+for col in ["gdp_pc", "life_exp"]:
+    print(f"  {col}: {df.dropna(subset=[col])['year'].max()}")
+    
