@@ -61,24 +61,9 @@ Trong Jupyter chọn *Kernel → Restart & Run All*. Lần đầu notebook cần
 
 | Vai | Thành viên | Việc chính | Pull request |
 |---|---|---|---|
-| Điều phối | *(tên)* | Chia việc, họp nhanh, trình bày kết quả | *(#)* |
-| Kỹ sư dữ liệu | *(tên)* | Lấy dữ liệu, ghi nguồn và giấy phép, làm sạch | *(#)* |
-| Phân tích viên | *(tên)* | Trả lời hai câu hỏi bằng pandas | *(#)* |
-| Trực quan, kể chuyện | *(tên)* | Vẽ biểu đồ, viết slide kết quả | *(#)* |
-| Kiểm định, tài liệu | *(tên)* | Duyệt pull request, chạy lại notebook, viết README, rà checklist đạo đức | *(#)* |
+| Điều phối | Trương Kim Anh Thư | Chia việc, họp nhanh, trình bày kết quả | *(#)* |
+| Kỹ sư dữ liệu | Nguyễn Ngọc Mai | Lấy dữ liệu, ghi nguồn và giấy phép, làm sạch | *(#)* |
+| Phân tích viên | Vũ Bảo Gia | Trả lời hai câu hỏi bằng pandas hoặc SQL | *(#)* |
+| Trực quan, kể chuyện | Phạm Tiến Dũng | Vẽ biểu đồ, viết slide kết quả | *(#)* |
+| Kiểm định, tài liệu | Mai Thị Hoàng Anh | Duyệt pull request, chạy lại notebook, viết README, rà checklist đạo đức | *(#)* |
 
-## Quy trình làm việc trên GitHub
-
-1. Mỗi người làm trên nhánh riêng, ví dụ `ten-ban/viec-lam`. Không đẩy trực tiếp lên `main`.
-2. Commit nhỏ, thông điệp rõ.
-3. Mở pull request, gắn người duyệt. Người duyệt chạy lại và comment trước khi gộp.
-4. Mỗi thành viên có ít nhất một pull request đã được duyệt và gộp.
-
-## Checklist đạo đức
-
-- [ ] Ghi đủ nguồn dữ liệu, mã chỉ số, ngày tải.
-- [ ] Đã xác nhận giấy phép dữ liệu và ghi vào README.
-- [ ] Mọi điểm dữ liệu bị loại hoặc sửa đều được nêu rõ và có lý do.
-- [ ] Kết luận không khẳng định quan hệ nhân quả khi chỉ có tương quan.
-- [ ] Biểu đồ có tiêu đề, đơn vị, nguồn và không cắt trục gây hiểu lầm.
-- [ ] Notebook chạy được từ đầu đến cuối trên máy người khác.
