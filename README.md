@@ -4,7 +4,6 @@ Câu hỏi
 1. Thu nhập bình quân đầu người của Việt Nam thay đổi ra sao so với khu vực từ năm 2000?
 2. Tuổi thọ có đi cùng thu nhập không?
 Kết luận:
-> Nhóm điền sau khi chạy xong notebook (mỗi câu 1–2 dòng, kèm con số).
 - **Câu 1:**
 -  Việt Nam tăng nhanh nhất khu vực. GDP bình quân đầu người năm 2025 gấp khoảng 3,55 lần năm 2000 (chỉ số 355), trong khi Indonesia là 249, Singapore 203, Thái Lan 193. Khoảng cách thu hẹp: so với Thái Lan từ 34% lên 64%, so với Indonesia từ 66% lên 95%.
 - **Câu 2:** …
