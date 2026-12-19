@@ -17,7 +17,8 @@ Dữ liệu:
 - Nước: Việt Nam, Thái Lan, Indonesia, Singapore, Malaysia, Philippines, Campuchia.
 - Giai đoạn: 2000 đến năm mới nhất có số liệu.
 - Ngày tải: 16/12/2026
-
+Kết luận:
+Từ năm 2000 đến nay, Việt Nam không chỉ có tốc độ tăng GDP bình quân đầu người nhanh nhất nhóm so sánh mà còn thu hẹp đáng kể khoảng cách với Indonesia và Thái Lan. Tuổi thọ có xu hướng đồng biến với thu nhập ở cả khu vực, nhưng Việt Nam duy trì mức tuổi thọ cao hơn mặt bằng thu nhập tương ứng — cho thấy lợi thế về y tế công cộng và điều kiện sống cơ bản, đồng thời đặt ra bài toán nâng chất lượng tăng trưởng để giữ đà bứt phá ở các ngưỡng thu nhập cao hơn.
 
 
 
