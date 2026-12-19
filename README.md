@@ -28,9 +28,9 @@ Từ năm 2000 đến nay, Việt Nam không chỉ có tốc độ tăng GDP bì
 
 | Vai | Thành viên | Việc chính | Pull request |
 |---|---|---|---|
-| Điều phối | Trương Kim Anh Thư | Chia việc, họp nhanh, trình bày kết quả | *(#)* |
-| Kỹ sư dữ liệu | Nguyễn Ngọc Mai | Lấy dữ liệu, ghi nguồn và giấy phép, làm sạch | *(#)* |
-| Phân tích viên | Vũ Bảo Gia | Trả lời hai câu hỏi bằng pandas | *(#)* |
-| Trực quan, kể chuyện | Phạm Tiến Dũng | Vẽ biểu đồ, viết slide kết quả | *(#)* |
-| Kiểm định, tài liệu | Mai Thị Hoàng Anh | Duyệt pull request, chạy lại notebook, viết README, rà checklist đạo đức | *(#)* |
+| Điều phối | Trương Kim Anh Thư | Chia việc, họp nhanh, trình bày kết quả 
+| Kỹ sư dữ liệu | Nguyễn Ngọc Mai | Lấy dữ liệu, ghi nguồn và giấy phép, làm sạch 
+| Phân tích viên | Vũ Bảo Gia | Trả lời hai câu hỏi bằng pandas hoặc SQL
+| Trực quan, kể chuyện | Phạm Tiến Dũng | Vẽ biểu đồ, viết slide kết quả 
+| Kiểm định, tài liệu | Mai Thị Hoàng Anh | Duyệt pull request, chạy lại notebook, viết README, rà checklist đạo đức 
 
