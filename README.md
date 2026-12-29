@@ -6,7 +6,7 @@ Câu hỏi
 Kết luận:
 - **Câu 1:**
 -  Việt Nam tăng nhanh nhất khu vực. GDP bình quân đầu người năm 2025 gấp khoảng 3,55 lần năm 2000 (chỉ số 355), trong khi Indonesia là 249, Singapore 203, Thái Lan 193. Khoảng cách thu hẹp: so với Thái Lan từ 34% lên 64%, so với Indonesia từ 66% lên 95%.
-- **Câu 2:** …
+- **Câu 2:**
 - Tuổi thọ và thu nhập đi cùng chiều (hệ số tương quan khoảng 0,87), thu nhập gấp đôi đi cùng tuổi thọ cao hơn khoảng 2,9 năm.
 Việt Nam luôn nằm cao hơn đường xu hướng của các nước còn lại: khoảng 6,0 năm (2000), 4,8 năm (2010), 3,3 năm (2020), 3,1 năm (2024). Khoảng cách này đang giảm dần.
 Dữ liệu:
